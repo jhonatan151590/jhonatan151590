@@ -38,6 +38,10 @@ collection backend in Go + PostgreSQL.
   Docker + docker compose, GitHub Actions CI (unit, race and PostgreSQL integration tests).
 - Read the write-up: [the 504 that came from a materialized view](https://github.com/jhonatan151590/tax-collection-service/blob/main/docs/case-study.md).
 
+**[catalogo-limpio](https://github.com/jhonatan151590/catalogo-limpio)** ([live demo](https://jhonatan151590.github.io/catalogo-limpio/)) — free,
+100% client-side CSV catalogue cleaner (vanilla JS, no backend): removes duplicate products,
+normalises Latin-format prices, trims whitespace and exports UTF-8 with BOM.
+
 ---
 
 ### How I like to work
